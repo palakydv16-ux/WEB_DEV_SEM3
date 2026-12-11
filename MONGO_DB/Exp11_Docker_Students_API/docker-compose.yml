@@ -1,0 +1,19 @@
+# runs the node app and mongodb together
+services:
+  mongo:
+    image: mongo:7
+    volumes:
+      - mongo-data:/data/db
+
+  app:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - MONGO_URL=mongodb://mongo:27017/studentDB
+    depends_on:
+      - mongo
+    restart: on-failure
+
+volumes:
+  mongo-data:
