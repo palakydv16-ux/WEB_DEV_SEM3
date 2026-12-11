@@ -1,0 +1,13 @@
+{
+  "name": "exp9-students-rest-api",
+  "version": "1.0.0",
+  "description": "REST API for students using Express and MongoDB",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^8.0.0"
+  }
+}
